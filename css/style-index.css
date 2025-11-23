@@ -1,0 +1,437 @@
+h1,
+h2,
+h4,
+h5,
+h6 {
+  font-family: "Days One", sans-serif !important;
+}
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.container-50px {
+  padding-inline: 50px;
+}
+img {
+  width: 100%;
+  height: 100%;
+}
+.margin-top{
+    margin-top: 150px;
+}
+.margin-top2{
+    margin-top: 80px;
+}
+.margin-bot{
+    margin-bottom: 70px !important;
+}
+.font-size{
+  font-size: 50px;
+}
+ul{
+  list-style: none;
+  margin: 0px;
+  padding: 0px;
+}
+li{
+  margin-top: 15px;
+}
+a{
+  text-decoration: none;
+}
+
+/* =================bg =================*/
+.bg-Near-Black {
+  background-color: #0b0e13;
+}
+.bg-color1 {
+  background-color: #cbfe1c;
+}
+.bg-color2{
+  background-color: #1E2939;
+}
+.bg-color3{
+  background-color: #364153;
+}
+/* =============color-font================== */
+.color-font1 {
+  color: #cbfe1c !important;
+}
+
+/* ================navbar============ */
+.custom-hover-link:hover {
+  color: #cbfe1c !important;
+  opacity: 1;
+}
+.hover-button2:hover {
+  background-color: #cbfe1c !important;
+  opacity: 1;
+  color: black !important;
+}
+.hover-button1:hover {
+  background-color: #a4ce1a;
+}
+#Header:hover .hover-nav1 a{
+color: #cbfe1c !important;
+}
+/* =======================Header============ */
+#Header {
+  width: 100%;
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.9)), url(../img/hero-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  padding-top: 150px;
+  background-attachment: fixed;
+}
+#Header .text h1 {
+  font-size: 60px;
+}
+#Header .img {
+  height: 400px;
+  background-image: url(../img/hero-img.png);
+  background-size: cover;
+  background-position: center;
+  border: solid 5px #a4ce1a;
+  position: relative;
+}
+#Header .img div {
+  width: fit-content;
+  position: absolute;
+  bottom: -30px;
+  left: -30px;
+}
+#Header .text button.bg-transparent {
+  border: solid 2px #cbfe1c;
+  color: #cbfe1c;
+  margin-left: 20px;
+}
+/* ============after / before============= */
+.after1::after {
+  content: "";
+  width: 90px;
+  height: 5px;
+  background-image: radial-gradient(#cbfe1c  , black);
+  margin-left: 20px;
+}
+.after1::before {
+  content: "";
+  width: 90px;
+  height: 5px;
+  background-image: radial-gradient(#cbfe1c  , black);
+  margin-right: 20px;
+}
+/* ======================section 2 ============ */
+ #Games .carousel-item .cards{
+    /* height: fit-content; */
+ }
+ .carousel-item{
+    /* height: 350px; */
+ }
+ #Games .carousel-item .card{
+    /* height: fit-content; */
+    /* height: 420px; */
+ }
+ 
+#Games .carousel-item .card-hover {
+    transition: position 0.5s ; 
+    overflow: hidden; 
+}
+/* ============================================ */
+#Games .carousel-item .card-hover img{
+    transition: all 1s;
+}
+#Games .carousel-item .card-hover:hover img{
+    transform:scale(1.1);
+} 
+/* ================================================ */
+ .card-hover:hover {
+    border: solid 1px rgb(203, 254, 28) !important;
+} 
+/* ==================================================== */
+.pos-top {
+    position: absolute;
+    top: -20px;
+    margin-left: 20px;
+    transition:all 1s ; 
+    z-index: 5;
+}
+#Games .carousel-item .card-hover:hover .pos-top {
+    top: 20px;
+}
+/* ========================================================= */
+.pos-bot {
+    position: absolute;
+    background-image: linear-gradient(
+        rgba(203, 254, 28, 0), 
+        rgba(203, 254, 28, 1) 
+    );
+    bottom: -100px;
+    width: 100%;
+    transition: bottom 0.5s ease-in-out; 
+}
+#Games .carousel-item .card-hover:hover .pos-bot {
+    bottom: 0px; 
+}
+ #carouselExample .button-scr{
+    width: 70px;
+    height: 70px;
+    border: solid gray 2px;
+ }
+ #carouselExample .btn{
+    border: solid #cbfe1c 3px;
+ }
+ /* ================================What We Do============== */
+.what-we-do .card{
+    border: 0px;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #1A1A1A;
+    transition: color 1s;
+}
+.what-we-do{
+  display: grid;
+  grid-template-columns: repeat(4 , 1fr);
+  gap: 20px;
+    grid-template-areas:
+    "card1 card2 card3 card4"
+    "card5 card6 card7 card8"
+    ;
+}
+.what-we-do .card1{
+  grid-area: card1;
+}
+.what-we-do .card2{
+  grid-area: card2;
+}
+.what-we-do .card3{
+  grid-area: card3;
+}
+.what-we-do .card4{
+  grid-area: card4;
+}
+.what-we-do .card5{
+  grid-area: card5;
+}
+.what-we-do .card6{
+  grid-area: card6;
+}
+.what-we-do .card7{
+  grid-area: card7;
+}
+.what-we-do .card8{
+  grid-area: card8;
+}
+/* ============== */
+.what-we-do .card:hover .icon{
+  background-color: #cbfe1c !important;
+  /* color: black !important; */
+}
+.what-we-do .card:hover i
+{
+  color: #0b0e13 !important;
+}
+.what-we-do .card .icon{
+  transition: all 1s;
+}
+/* =============================== */
+.triangle-top{
+  width: 30px;
+  height: 30px;
+  background-image:linear-gradient(
+    135deg,#cbfe1c 50%,transparent 50%
+  );
+  position: absolute;
+  left: -10px;
+  top: -10px;
+  transition: all 0.5s;
+}
+.what-we-do .card:hover .triangle-top{
+  left: 15px;
+  top: 15px;
+}
+/* ==================== */
+.triangle-bot{
+  width: 30px;
+  height: 30px;
+  background-image:linear-gradient(
+    -45deg,#cbfe1c 50%,transparent 50%
+  );
+  position: absolute;
+  right: -10px;
+  bottom: -10px;
+  transition: all 0.5s;
+}
+.what-we-do .card:hover .triangle-bot{
+  right: 15px;
+  bottom: 15px;
+}
+.line{
+  width: 50%;
+  height: 3px;
+  background-image: linear-gradient(80deg , transparent 1% ,#cbfe1c ,transparent 99%);
+  margin: auto;
+  box-shadow: 1px 1px 8px 4px#a4ce1a;
+}
+/* ================ animate ===========*/
+.animate{
+  background-image: 
+        radial-gradient( rgba(152, 243, 7) 0%, transparent 70%);
+}
+.animate-logo{
+  width: 110px !important;
+  /* height: 150px !important; */
+}
+.animate-lift{
+  animation-name: slide-lift;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+@keyframes slide-lift{
+  0%{
+    transform: translateX(0px);
+  }
+  100%{
+    transform: translateX(-90%);
+  }
+  
+}
+
+/* =========== */
+.animate-right{
+  animation-name: slide-right;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+@keyframes slide-right{
+  0%{
+    transform: translateX(-90%);
+  }
+  100%{
+    transform: translateX(0px);
+  }
+  
+}
+
+/* ================= section 3 =======*/
+#our-team .cards {
+  display: grid !important;
+  grid-template-columns: repeat(4 , 1fr) !important;
+  grid-template-areas: 
+    "card1 card2 card3 card4"
+    "card5 card6 card7 card8"
+  ;
+  gap: 30px;
+}
+#our-team .card{
+  border-radius: 20px;
+  overflow: hidden;
+  border: 0px;
+    transition: all 1s;
+    height: 350px;
+}
+
+#our-team .cards .card1 {
+  grid-area: card1;
+}
+#our-team .cards .card2 {
+  grid-area: card2;
+}
+#our-team .cards .card3 {
+  grid-area: card3;
+}
+#our-team .cards .card4 {
+  grid-area: card4;
+}
+#our-team .cards .card5 {
+  grid-area: card5;
+}
+#our-team .cards .card6 {
+  grid-area: card6;
+}
+#our-team .cards .card7 {
+  grid-area: card7;
+}
+#our-team .cards .card8 {
+  grid-area: card8;
+}
+.rotate{
+  transform: rotate(-90deg);
+ width: fit-content;
+ height: fit-content;
+ 
+}
+
+.hover-team{
+  position: absolute;
+  z-index: 3;
+  background-color: rgba(26, 26, 26 ,0.2);
+  width: 100%;
+  height: 100%;
+ top: 0px;
+transition: top 0.5s ease-out;
+}
+#our-team .cards .card img{
+  filter: grayscale(100%);
+    transition: filter 0.5s ease-in-out ;
+}
+#our-team .cards .card:hover img{
+ 
+  filter: grayscale(0%);
+}
+#our-team .cards .card:hover .hover-team{
+ top: -100%;
+}
+#our-team .cards .card:hover .color1{
+  color:#a4ce1a !important;
+}
+/* ===============section 4=============*/
+#contact-us .logo
+{
+  width: 70px;
+  height: 70px;
+}
+
+#contact-us{
+  background-color: #0F1623;
+}
+.social-media{
+  background-image: linear-gradient(120deg , #CAFE1F , #0CDF72);
+}
+.social-media-logo{
+  width: 50px;
+  height:50px ;
+  margin-right: 20px;
+}
+#contact-us input{
+  height: 50px;
+  border-radius:10px;
+  border: solid 1px #626d7e !important;
+}
+textarea {
+  height: 190px;
+}
+select {
+  height: 60px;
+}
+.checkbox{
+  width: 20px;
+}
+.line-forme{
+  height: 2px;
+  width: 100%;
+  background-color: #364153;
+}
+.hover-icone:hover{
+  color: #cbfe1c;
+}
+#fot li:hover a{
+  color: #cbfe1c !important;
+}
+#fot li:hover{
+  color: #cbfe1c !important;
+}
